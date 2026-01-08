@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Same head as index.html with page-specific meta -->
+    <title>Join DIC Humanities Club | Membership Benefits & Registration</title>
+    <meta name="description" content="Become a member of Dhaka Imperial College Humanities Club. Develop leadership, critical thinking, and cultural awareness skills. Student club registration.">
+</head>
+<body>
+    <!-- Same header as index.html -->
+    
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <h1>Join DIC Humanities Club</h1>
+                <p>Shape your college experience, develop leadership skills, and join a community of thinkers and creators.</p>
+            </div>
+        </section>
+        
+        <section class="membership-benefits">
+            <div class="container">
+                <h2>Membership Benefits</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <h3>Skill Development</h3>
+                        <ul>
+                            <li>Public speaking & debate training</li>
+                            <li>Event management experience</li>
+                            <li>Research and writing workshops</li>
+                            <li>Leadership opportunities</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <h3>Networking</h3>
+                        <ul>
+                            <li>Connect with industry professionals</li>
+                            <li>Alumni network access</li>
+                            <li>Inter-college collaborations</li>
+                            <li>Mentorship programs</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <h3>Certification</h3>
+                        <ul>
+                            <li>Participation certificates</li>
+                            <li>Award recognition</li>
+                            <li>Leadership certificates</li>
+                            <li>Portfolio development support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="membership-form">
+            <div class="container">
+                <h2>Registration Form</h2>
+                <form id="membershipForm" action="/submit-membership" method="POST">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required aria-required="true">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="studentId">Student ID *</label>
+                            <input type="text" id="studentId" name="studentId" required aria-required="true">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="department">Academic Department *</label>
+                            <select id="department" name="department" required>
+                                <option value="">Select Department</option>
+                                <option value="humanities">Humanities</option>
+                                <option value="science">Science</option>
+                                <option value="business">Business Studies</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label>Areas of Interest *</label>
+                            <div class="checkbox-group">
+                                <label>
+                                    <input type="checkbox" name="interest[]" value="debate">
+                                    Debate & Public Speaking
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="interest[]" value="research">
+                                    Research & Writing
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="interest[]" value="cultural">
+                                    Cultural Activities
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="interest[]" value="event">
+                                    Event Management
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="experience">Previous Experience (if any)</label>
+                            <textarea id="experience" name="experience" rows="4"></textarea>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="motivation">Why do you want to join DIC Humanities Club? *</label>
+                            <textarea id="motivation" name="motivation" rows="6" required></textarea>
+                        </div>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <button type="submit" class="btn btn-primary">Submit Application</button>
+                        <p class="form-note">We'll contact you within 3-5 working days after reviewing your application.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+        
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Who can join the Humanities Club?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Any current student of Dhaka Imperial College can join, regardless of academic department. We welcome students from Science, Business, and Humanities backgrounds.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            Is there any membership fee?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>There's a nominal annual membership fee of ৳200 for regular members. Executive committee positions may have additional responsibilities but no extra fees.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false">
+                            How often do meetings occur?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>We hold general meetings every two weeks. Department-specific meetings occur weekly. All members receive event notifications via email and our social media groups.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Same footer as index.html -->
+    
+    <script>
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const isExpanded = button.getAttribute('aria-expanded') === 'true';
+                button.setAttribute('aria-expanded', !isExpanded);
+                
+                const answer = button.nextElementSibling;
+                const icon = button.querySelector('.faq-icon');
+                
+                if (!isExpanded) {
+                    answer.style.maxHeight = answer.scrollHeight + 'px';
+                    icon.textContent = '-';
+                } else {
+                    answer.style.maxHeight = '0';
+                    icon.textContent = '+';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

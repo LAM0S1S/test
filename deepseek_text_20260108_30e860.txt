@@ -1,0 +1,11 @@
+dic-humanities-theme/
+├── style.css (with WordPress header)
+├── index.php
+├── header.php
+├── footer.php
+├── page.php
+├── single.php
+├── functions.php
+├── template-parts/
+├── assets/
+└── js/
